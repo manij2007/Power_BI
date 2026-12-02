@@ -1,123 +1,89 @@
-# 🦠 COVID-19 Dataset Analytics
-
-<p align="center">
-  <strong>Exploring Global COVID-19 Data Through Business Intelligence</strong>
-</p>
-
-<p align="center">
-  An interactive Power BI dashboard designed to analyze COVID-19 cases, deaths, and their global distribution across countries and continents.
-</p>
-
----
+# 🌍 COVID-19 Dataset Analytics
 
 ## 📌 Project Overview
 
-**COVID-19 Dataset Analytics** is a Business Intelligence project developed using Microsoft Power BI to explore and visualize the global impact of the COVID-19 pandemic.
+This project focuses on analyzing global COVID-19 data using Microsoft Power BI.
 
-The dashboard provides an overview of confirmed cases, new cases, and total deaths, helping users understand how the pandemic has affected different regions around the world.
-
-Through interactive visualizations and geographical comparisons, this project transforms COVID-19 data into meaningful insights.
+An interactive dashboard was developed to explore the distribution of COVID-19 cases and deaths across different continents and countries, providing a structured overview of the pandemic through data visualization and analytical reporting.
 
 ## 🎯 Project Objectives
 
-- Analyze the global distribution of COVID-19 cases.
-- Explore total and newly reported cases.
-- Examine COVID-19 deaths across different continents.
-- Compare the impact of the pandemic across countries.
-- Identify regions with higher reported death counts.
-- Present complex health-related data through clear visualizations.
+- Analyze global COVID-19 cases and deaths.
+- Compare the distribution of total cases across continents.
+- Examine total deaths across different continents.
+- Identify countries with higher reported death counts.
+- Present key pandemic-related metrics through interactive visualizations.
 
-## 📊 Dashboard Features
+## 📂 Dataset Overview
 
-The dashboard includes several visual components designed to provide a comprehensive overview of COVID-19 statistics.
+The dataset contains COVID-19 statistics organized by geographical dimensions and pandemic-related measurements.
 
-### 1. Key Performance Indicators (KPIs)
+**Main Variables Used:**
 
-KPI cards highlight important pandemic statistics:
+| Column | Description |
+|---|---|
+| Continent | Geographical continent |
+| Country | Country name |
+| Total Cases | Total reported COVID-19 cases |
+| Total Deaths | Total reported COVID-19 deaths |
+| New Cases | Newly reported COVID-19 cases |
 
-- **Total Deaths** – Overall reported COVID-19 deaths.
-- **Total Cases** – Total reported COVID-19 cases.
-- **New Cases** – Newly reported COVID-19 cases.
+## 🗂️ Report Structure
 
-### 2. COVID-19 Cases by Continent
+**Total Report Pages: 1**
 
-A pie chart illustrates the distribution of total reported cases across different continents.
-
-This visualization helps compare the relative share of reported cases in each region.
-
-### 3. COVID-19 Deaths by Continent
-
-A second pie chart presents the distribution of total deaths across continents, providing a geographical perspective on the pandemic's reported impact.
-
-### 4. Deaths by Country
-
-A treemap visualizes total reported deaths across individual countries.
-
-This allows users to identify countries with larger reported death counts and compare their relative contributions.
-
-### 5. Country-Level Data Table
-
-A detailed table provides country-level information, including:
-
-- Continent
-- Country
-- Total Deaths
-
-The table is sorted by total deaths in descending order to make comparisons easier.
+| Page | Name |
+|---|---|
+| 01 | COVID-19 Overview |
 
 ## 🛠️ Tools & Technologies
 
-| Tool | Purpose |
-|---|---|
-| Microsoft Power BI | Dashboard development and visualization |
-| Power Query | Data preparation and transformation |
-| DAX | Measures and analytical calculations |
-| Data Visualization | Presenting analytical findings |
-| Business Intelligence | Exploring global pandemic statistics |
+- **Microsoft Power BI** – Dashboard development and data visualization
+- **DAX** – Measures and analytical calculations
+- **Power Query** – Data preparation and transformation
+- **Data Visualization** – Representing geographical and statistical data
 
-## 🔍 Key Analytical Questions
+## 📈 Dashboard Overview
 
-This project helps investigate several important questions:
+The dashboard consists of three main sections:
 
-- Which continents account for the largest share of reported COVID-19 cases?
-- How are reported deaths distributed across continents?
-- Which countries have the highest reported death counts?
-- What is the relationship between total cases and total deaths?
-- How does the global distribution of the pandemic vary across regions?
+### 1. Key Performance Indicators (KPIs)
 
-## 📁 Project Structure
+Three KPI Cards provide an overview of important COVID-19 metrics:
 
-```text
-Covid19_Dataset_Analytics/
-│
-├── Covid19_Dataset_Analytics.pbix
-│
-└── README.md
-```
+- Total Cases
+- Total Deaths
+- New Cases
 
-## 🚀 Getting Started
+### 2. Continental Analysis
 
-To explore the dashboard:
+Two Pie Charts visualize the distribution of COVID-19 statistics across continents:
 
-1. Clone or download this repository.
-2. Install [Microsoft Power BI Desktop](https://powerbi.microsoft.com/desktop/).
-3. Open `Covid19_Dataset_Analytics.pbix`.
-4. Explore the dashboard and its visualizations.
+- Total Cases by Continent
+- Total Deaths by Continent
 
-## 💡 Project Purpose
+### 3. Country-Level Analysis
 
-This project demonstrates how Business Intelligence tools can be used to transform large-scale public health datasets into understandable visual insights.
+The dashboard includes two additional visualizations:
 
-By leveraging Microsoft Power BI, it provides a practical example of data analysis, geographical comparison, KPI monitoring, and interactive dashboard development.
+- **Treemap:** Total Deaths by Country
+- **Table:** Total Deaths by Continent and Country
 
-**Note:** COVID-19 statistics depend on the underlying dataset, reporting practices, and reporting period. The dashboard presents reported figures rather than independently verified estimates.
+These visualizations provide a more detailed geographical perspective on the distribution of COVID-19 deaths.
+
+## 💡 Key Focus Areas
+
+- Global pandemic data analysis
+- Geographical data comparison
+- Continental and country-level analysis
+- KPI development
+- Data visualization and reporting
+- Business intelligence with Power BI
+
+## 🚀 Project Goals
+
+This project demonstrates the use of Power BI to transform global COVID-19 statistics into meaningful visual insights and explore geographical patterns in pandemic-related data.
 
 ---
 
-<p align="center">
-  <strong>Turning Global Health Data into Meaningful Insights.</strong>
-</p>
-
-<p align="center">
-  Made with ❤️ using Microsoft Power BI
-</p>
+**Turning Global Data into Meaningful Insights.** 🌍
