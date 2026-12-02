@@ -1,107 +1,98 @@
 # 🏅 Olympics Dataset Analytics
 
-<p align="center">
-  <strong>Exploring Olympic History Through Data Analytics & Visualization</strong>
-</p>
-
-<p align="center">
-  An interactive Power BI dashboard designed to analyze Olympic medal distributions, compare countries, explore sports categories, and uncover insights based on athletes' age and gender.
-</p>
-
----
-
 ## 📌 Project Overview
 
-**Olympics Dataset Analytics** is a Business Intelligence project developed using Microsoft Power BI. The main goal is to explore Olympic data and gain a better understanding of medal distributions across countries, sports, seasons, and athlete demographics.
+This project focuses on exploring and analyzing Olympic Games data using Microsoft Power BI.
 
-The dashboard transforms Olympic data into interactive visualizations, making it easier to identify patterns, compare performance, and explore different aspects of Olympic competitions.
+An interactive multi-page dashboard was developed to examine medal distributions, athlete demographics, sports performance, and Olympic participation across different seasons.
+
+The project provides insights into Olympic medal statistics through data visualization and analytical reporting.
 
 ## 🎯 Project Objectives
 
-- Analyze Olympic medal distributions across different countries.
-- Compare medal counts between Olympic seasons.
+- Analyze overall Olympic medal statistics.
+- Compare Gold, Silver, and Bronze medal counts.
 - Explore medal distribution across different sports.
-- Investigate medal statistics based on gender.
-- Analyze medal counts associated with individual athletes.
-- Explore the relationship between athletes' age and medal distribution.
+- Examine medal statistics by gender.
+- Analyze medal distribution across different age groups.
+- Compare medal counts across Olympic seasons and countries.
 
-## 📊 Dashboard Features
+## 📂 Dataset Overview
 
-The project consists of two interactive report pages, each focusing on different aspects of Olympic data.
+The dataset contains Olympic-related information covering athletes, sports, countries, seasons, and medal achievements.
 
-### 1. Olympic Performance Overview
+**Main Variables Used:**
 
-This page provides a general overview of Olympic medal statistics through several visualizations.
+| Column | Description |
+|---|---|
+| Name | Athlete name |
+| Gender | Athlete gender |
+| Age | Athlete age |
+| Sport | Olympic sport |
+| Country | Country represented |
+| Season | Olympic season |
+| Medal | Medal category |
 
-**Key Visualizations:**
+## 🗂️ Report Structure
 
-- **Season & Country Analysis:** A column chart comparing medal counts across Olympic seasons and countries.
-- **Medals by Sport:** A treemap illustrating how medals are distributed across different sports.
-- **KPI Cards:** Summary cards displaying key medal-related metrics.
+**Total Report Pages: 2**
 
-### 2. Athlete & Medal Analysis
-
-This page focuses on athlete demographics and medal distribution.
-
-**Key Visualizations:**
-
-- **Medals by Gender:** A pie chart showing the distribution of medals between male and female athletes.
-- **Medals by Athlete:** A column chart comparing medal counts associated with individual athletes.
-- **Age-Based Medal Analysis:** A ribbon chart exploring medal distribution across different age groups.
+| Page | Name |
+|---|---|
+| 01 | Olympic Medal Overview |
+| 02 | Athlete & Medal Insights |
 
 ## 🛠️ Tools & Technologies
 
-| Tool | Purpose |
-|---|---|
-| Microsoft Power BI | Dashboard development and visualization |
-| Power Query | Data preparation and transformation |
-| DAX | Analytical calculations and measures |
-| Data Visualization | Exploring medal distribution and patterns |
-| Business Intelligence | Olympic performance analysis |
+- **Microsoft Power BI** – Dashboard development and data visualization
+- **DAX** – Measures and analytical calculations
+- **Power Query** – Data preparation and transformation
+- **Data Visualization** – Exploring Olympic statistics and patterns
 
-## 🔍 Key Analytical Questions
+## 📈 Dashboard Overview
 
-This dashboard helps answer several interesting questions:
+The project consists of two analytical report pages.
 
-- How are Olympic medals distributed across different seasons?
-- Which countries have higher medal counts?
-- Which sports account for the largest share of medals?
-- How does medal distribution differ by gender?
-- Which athletes have higher medal counts?
-- How does medal distribution vary across different age groups?
+### 1. Olympic Medal Overview
 
-## 📁 Project Structure
+This page provides a general overview of Olympic medal statistics.
 
-```text
-Olympics_Dataset_Analytics/
-│
-├── Olympics_Dataset_Analytics.pbix
-│
-└── README.md
-```
+**Key Performance Indicators (KPIs):**
 
-## 🚀 Getting Started
+- Total Medals
+- Total Gold Medals
+- Total Silver Medals
+- Total Bronze Medals
 
-To explore the dashboard:
+**Visualizations:**
 
-1. Clone or download this repository.
-2. Install [Microsoft Power BI Desktop](https://powerbi.microsoft.com/desktop/).
-3. Open `Olympics_Dataset_Analytics.pbix`.
-4. Navigate through the report pages.
-5. Interact with the charts and explore Olympic data from different perspectives.
+- **Treemap:** Top 10 Sports by Medals
+- **Column Chart:** Medal Count by Season and Country
 
-## 💡 Project Purpose
+### 2. Athlete & Medal Insights
 
-This project demonstrates how Business Intelligence and data visualization techniques can be applied to sports analytics.
+This page focuses on athlete-related characteristics and medal distributions.
 
-By using Microsoft Power BI, Olympic data is transformed into meaningful visual insights, providing an interactive way to explore historical sporting performance, medal distributions, and athlete demographics.
+**Visualizations:**
+
+- **Pie Chart:** Count of Medal by Gender
+- **Column Chart:** Count of Medal by Names and Medals
+- **Ribbon Chart:** Medal Distribution by Age and Medal Type
+
+## 💡 Key Focus Areas
+
+- Olympic medal analysis
+- Athlete demographic analysis
+- Sports performance comparison
+- Gender-based medal distribution
+- Age-based medal analysis
+- Olympic season comparisons
+- KPI development and dashboard design
+
+## 🚀 Project Goals
+
+This project demonstrates how Microsoft Power BI can be used to explore sports datasets, identify meaningful patterns, and transform Olympic statistics into interactive visual insights.
 
 ---
 
-<p align="center">
-  <strong>Turning Olympic Data into Meaningful Insights.</strong>
-</p>
-
-<p align="center">
-  Made with ❤️ using Microsoft Power BI
-</p>
+**Turning Olympic Data into Meaningful Insights.** 🏅
